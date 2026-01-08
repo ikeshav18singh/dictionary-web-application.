@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f6ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #ffffff;
+    padding: 25px;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 10px 15px;
+    cursor: pointer;
+    background: #4a6cff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.search-box button:hover {
+    background: #3a56d4;
+}
+
+.result {
+    margin-top: 20px;
+}
+
+.result p {
+    margin: 8px 0;
+}
+
+.audio-btn {
+    margin-top: 10px;
+}
